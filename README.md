@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:ff6b35&height=220&section=header&text=Amrit%20Singh%20Rawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20DTU%20%2726%20%C2%B7%20Ex-NVIDIA%20Intern&descAlignY=58&descSize=18" width="100%" alt="Amrit Singh Rawat"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:76b900&height=220&section=header&text=Amrit%20Singh%20Rawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20DTU%20%2726%20%C2%B7%20Ex-NVIDIA%20Intern&descAlignY=58&descSize=18" width="100%" alt="Amrit Singh Rawat"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF6B35&center=true&vCenter=true&width=720&lines=Ex-NVIDIA+Intern+%C2%B7+Compiler+Verification+Tools;I+build+LLM%2FRAG+developer+tools;Python+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+FastAPI;Currently%3A+Docker+shipping+%2B+MCP+server" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=76B900&center=true&vCenter=true&width=720&lines=Ex-NVIDIA+Intern+%C2%B7+Compiler+Verification+Tools;I+build+LLM%2FRAG+developer+tools;Python+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+FastAPI;Currently%3A+Docker+shipping+%2B+MCP+server" alt="Typing SVG"/></a>
 
 </div>
 
@@ -76,10 +76,10 @@ Citations come from the database, never the model, and are pinned to the indexed
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b35&icon_color=ff6b35" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b35" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900&icon_color=76b900" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=ff6b35&fire=ff6b35&currStreakLabel=ff6b35" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=76b900&fire=76b900&currStreakLabel=76b900" alt="Contribution streak"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake-dark.svg"/>
@@ -93,5 +93,5 @@ Citations come from the database, never the model, and are pinned to the indexed
 DTU B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:76b900,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
 </div>
