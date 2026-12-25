@@ -17,7 +17,7 @@ Open to SDE roles in Bengaluru, Gurugram, Noida, Pune, Delhi, or remote.
 ## Experience
 
 **NVIDIA — Software Engineer Intern** · Jan–Jul 2026 · Bengaluru
-Compiler Verification Dev Tools. Local reproduction framework for failed GPU regressions (~50–80 min setup → ~20 s) and a capture-ranking system where the top third of ~900 graphics captures catches ~77% of regressions. Owned both from SRD to rollout.
+Compiler Verification Dev Tools. **Local Reproduction Framework** for failed GPU regressions (~50–80 min setup → ~20 s) and **Graphics API Capture Prioritization**, ranking ~900 graphics captures by regression risk so the top third catches ~77% of regressions. Owned both from SRD to rollout.
 `Python · Flask · Celery · Redis · PostgreSQL`
 
 **NMTronics — Full-Stack Intern** · Jun–Jul 2025 · Noida
