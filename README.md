@@ -6,7 +6,7 @@
 
 </div>
 
-At NVIDIA I built compiler-verification tooling that cut GPU regression setup from ~50–80 minutes to ~20 seconds. Now I build LLM/RAG developer tools in Python and TypeScript.
+At NVIDIA I built two dev tools: **Local Reproduction Framework** (GPU regression setup ~50–80 min → ~20 s) and **Graphics API Capture Prioritization** (top third of ~900 captures catches ~77% of regressions). Now I build LLM/RAG developer tools in Python and TypeScript.
 
 Open to SDE roles in Bengaluru, Gurugram, Noida, Pune, Delhi, or remote.
 
