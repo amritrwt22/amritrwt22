@@ -6,7 +6,9 @@
 
 </div>
 
-At NVIDIA I built two dev tools: **Local Reproduction Framework** (GPU regression setup ~50–80 min → ~20 s) and **Graphics API Capture Prioritization** (top third of ~900 captures catches ~77% of regressions). Now I build LLM/RAG developer tools in Python and TypeScript.
+At NVIDIA, I worked in the GPU Compiler Verification Dev Tools team, building developer tooling for regression debugging and prioritization.
+
+Now I build AI developer tools that help developers across the SDLC and make AI usage more efficient.
 
 Open to SDE roles in Bengaluru, Gurugram, Noida, Pune, Delhi, or remote.
 
