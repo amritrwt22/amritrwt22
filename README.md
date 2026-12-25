@@ -2,7 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:76b900&height=220&section=header&text=Amrit%20Singh%20Rawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20DTU%20%2726%20%C2%B7%20Ex-NVIDIA%20Intern&descAlignY=58&descSize=18" width="100%" alt="Amrit Singh Rawat"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=76B900&center=true&vCenter=true&width=720&lines=Ex-NVIDIA+Intern+%C2%B7+Compiler+Verification+Tools;I+build+LLM%2FRAG+developer+tools;Python+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+FastAPI;Currently%3A+Docker+shipping+%2B+MCP+server" alt="Typing SVG"/></a>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=76B900&center=true&vCenter=true&width=640&lines=Ex-NVIDIA+Intern+%C2%B7+2026;DTU+B.Tech+IT+%2726+%C2%B7+Minor+in+AI+%26+ML;GenAI+Developer+Tooling" alt="Typing SVG"/></a>
 
 </div>
 
@@ -67,12 +68,19 @@ Citations come from the database, never the model, and are pinned to the indexed
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Languages:** Python · C++ · C · SQL · TypeScript · JavaScript
-**AI & retrieval:** LangChain · RAG · embeddings · pgvector · structured output · Gemini APIs
-**Backend & web:** FastAPI · Flask · Celery · Node.js · Express · React · Next.js
-**Data & tools:** PostgreSQL · Redis · Docker · GitLab CI · Perforce · pytest · Linux
+**AI & retrieval:** LangChain · RAG · embeddings · vector search · pgvector · chunking · retrieval evaluation · structured output · LLM APIs (Gemini) · prompt engineering
+**Backend & web:** FastAPI · Flask · Celery · REST APIs · Node.js · Express · React · Next.js
+**Databases & tools:** PostgreSQL · Redis · MongoDB · Docker · Git · GitLab CI · Perforce · pytest · Linux · Postman
+**CS fundamentals:** Data Structures & Algorithms · Operating Systems · DBMS · OOP · LLD & design patterns
 
 ## 📊 GitHub stats
 
