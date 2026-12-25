@@ -1,44 +1,97 @@
-# Amrit Singh Rawat
+<div align="center">
 
-**Software Engineer · DTU '26 · Ex-NVIDIA Intern**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:ff6b35&height=220&section=header&text=Amrit%20Singh%20Rawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20DTU%20%2726%20%C2%B7%20Ex-NVIDIA%20Intern&descAlignY=58&descSize=18" width="100%" alt="Amrit Singh Rawat"/>
 
-I build LLM-powered developer tools — terminal interfaces, codebase intelligence, and the engineering around them: context budgets, citations, rate limits, fallbacks.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF6B35&center=true&vCenter=true&width=720&lines=Ex-NVIDIA+Intern+%C2%B7+Compiler+Verification+Tools;I+build+LLM%2FRAG+developer+tools;Python+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+FastAPI;Currently%3A+Docker+shipping+%2B+MCP+server" alt="Typing SVG"/></a>
 
-Previously a Software Engineering Intern at **NVIDIA** (compilers/graphics, Bengaluru, Jan–Jul 2026) and a full-stack developer at **NMTronics** (Next.js CMS, Jun–Jul 2025). B.Tech IT from Delhi Technological University, AI/ML minor. LeetCode rating **1798**, 1500+ problems solved.
+</div>
+
+At NVIDIA I built compiler-verification tooling that cut GPU regression setup from ~50–80 minutes to ~20 seconds. Now I build LLM/RAG developer tools in Python and TypeScript.
 
 Open to SDE roles in Bengaluru, Gurugram, Noida, Pune, Delhi, or remote.
 
-**Contact:** [amritrwt22@gmail.com](mailto:amritrwt22@gmail.com)
+[![Email](https://img.shields.io/badge/Email-amritrwt22%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amritrwt22@gmail.com)
+![Open to SDE roles](https://img.shields.io/badge/Open_to-SDE_Roles-2ea44f?style=flat-square)
+![LeetCode](https://img.shields.io/badge/LeetCode-1798_·_1500%2B-FFA116?style=flat-square&logo=leetcode&logoColor=white)
+
+## Experience
+
+**NVIDIA — Software Engineer Intern** · Jan–Jul 2026 · Bengaluru
+Compiler Verification Dev Tools. Local reproduction framework for failed GPU regressions (~50–80 min setup → ~20 s) and a capture-ranking system where the top third of ~900 graphics captures catches ~77% of regressions. Owned both from SRD to rollout.
+`Python · Flask · Celery · Redis · PostgreSQL`
+
+**NMTronics — Full-Stack Intern** · Jun–Jul 2025 · Noida
+Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content updates ~70% faster.
+`Next.js · TypeScript · Strapi`
 
 ## Projects
 
-**[ThreadLine](https://github.com/amritrwt22/ThreadLine)** — Claude-style terminal chat app with persistent, context-aware conversations.
-Borderless keyboard-first TUI, conversation summarization and token budgeting for long chats, transport-independent services (CLI today, HTTP API tomorrow).
-`Python · Textual · FastAPI · PostgreSQL · LangChain · Gemini`
-
-**[RepoLens](https://github.com/amritrwt22/RepoLens)** — Ask a codebase a question, get an answer cited to exact file paths and line numbers.
-Indexes any GitHub repo into pgvector; citations are read from the database, never written by the model, so they can't point at files that don't exist. Says "not in this repo" instead of hallucinating.
+🔍 **[RepoLens](https://github.com/amritrwt22/RepoLens)** — Ask a codebase a question, get an answer cited to exact file paths and line numbers.
+Citations come from the database, never the model, and are pinned to the indexed commit SHA. Answer cache is keyed on that SHA, so re-indexing invalidates stale answers automatically. Recall@5 1.00 on the eval set.
 `Python · FastAPI · pgvector · Gemini · RAG`
 
-**[Issue Navigator](https://github.com/amritrwt22/Issue-Navigator)** — Paste a GitHub issue, get the files to change, cited to exact lines, and how similar bugs were fixed before.
-Hybrid semantic + identifier + past-issue search with rank fusion. Scored, not demoed: replays solved issues with the real fix hidden and measures file-localization accuracy.
+🖥️ **[ThreadLine](https://github.com/amritrwt22/ThreadLine)** — Claude-style terminal chat app with persistent conversations in PostgreSQL and summarization for long chats.
+`Python · Textual · FastAPI · PostgreSQL · LangChain · Gemini`
+
+🧭 **[Issue Navigator](https://github.com/amritrwt22/Issue-Navigator)** — Paste a GitHub issue, get the files to change, cited to exact lines, and how similar bugs were fixed before. Scored by replaying solved issues with the fix hidden.
 `Python · LangChain · pgvector · GitHub GraphQL · Gemini`
 
-**[nooa-swarm](https://github.com/amritrwt22/nooa-swarm)** — Generic multi-agent swarm on NVIDIA NOOA.
-An orchestrator spawns Researcher, Writer and Critic specialists — each one Python class with tools bundled as methods — and returns a critic-checked report. Local-first, BYOK, mock mode needs no key.
+🐝 **[nooa-swarm](https://github.com/amritrwt22/nooa-swarm)** — Multi-agent swarm on NVIDIA NOOA: orchestrator spawns Researcher, Writer and Critic specialists, returns a critic-checked report. Local-first, BYOK.
 `Python · NOOA · Gemini`
 
-**[WorkWave](https://github.com/amritrwt22/WorkWave-main)** — MERN booking platform for local businesses. JWT auth, real-time chat, [live demo](https://work-wave-five.vercel.app/).
-`React · Node.js · Express · MongoDB · Socket.io`
+💼 **[WorkWave](https://github.com/amritrwt22/WorkWave-main)** — MERN booking platform: dashboards, Razorpay payments, Socket.IO chat, JWT + OTP auth. [Live demo](https://work-wave-five.vercel.app/)
+`React · Node.js · Express · MongoDB`
 
 ## Currently
 
-- Shipping ThreadLine Docker-first: runnable in 2–3 commands, BYOK
-- Building a remote MCP server for RepoLens, so Claude, Cursor and ThreadLine can query indexed codebases as a tool
-- Learning in order: LLMs → tools/MCP → agents
+- Shipping ThreadLine Docker-first, BYOK
+- Building a remote MCP server for RepoLens so Claude, Cursor and ThreadLine can query indexed codebases as a tool
 
 ## Stack
 
-**Core:** Python · TypeScript · FastAPI · Next.js · PostgreSQL
-**AI/LLM:** RAG pipelines · embeddings · pgvector · LangChain · Gemini · context engineering
-**Also:** Docker · React · Node.js · MongoDB · REST/SSE · Git
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Languages:** Python · C++ · C · SQL · TypeScript · JavaScript
+**AI & retrieval:** LangChain · RAG · embeddings · pgvector · structured output · Gemini APIs
+**Backend & web:** FastAPI · Flask · Celery · Node.js · Express · React · Next.js
+**Data & tools:** PostgreSQL · Redis · Docker · GitLab CI · Perforce · pytest · Linux
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b35&icon_color=ff6b35" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b35" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=ff6b35&fire=ff6b35&currStreakLabel=ff6b35" alt="Contribution streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+
+DTU B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
+</div>
