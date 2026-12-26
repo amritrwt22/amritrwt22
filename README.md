@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:76b900&height=110&section=header" width="100%" alt="header"/>
+</div>
+
 # Amrit Singh Rawat
 
 **Software Engineer · Ex-NVIDIA Intern**
