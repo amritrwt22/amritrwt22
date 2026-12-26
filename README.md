@@ -1,6 +1,8 @@
 # Amrit Singh Rawat
 
-**Software Engineer · Delhi Technological University '26 · Ex-NVIDIA Intern**
+**Software Engineer · Ex-NVIDIA Intern**
+
+B.Tech in Information Technology with a Minor in AI & ML from Delhi Technological University, Class of 2026.
 
 At NVIDIA, I worked in the GPU Compiler Verification Dev Tools team, building developer tooling for regression debugging and prioritization.
 
