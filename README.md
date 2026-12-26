@@ -84,10 +84,20 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 ## 📊 GitHub stats
 
-# Amrit Singh Rawat
+<div align="center">
 
-**Software Engineer · Delhi Technological University '26 · Ex-NVIDIA Intern**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900&icon_color=76b900" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900" alt="Top languages"/>
 
+<img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=76b900&fire=76b900&currStreakLabel=76b900" alt="Contribution streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
 
 Delhi Technological University, B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
 
