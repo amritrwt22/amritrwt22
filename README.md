@@ -1,6 +1,6 @@
 # Amrit Singh Rawat
 
-**Software Engineer · DTU '26 · Ex-NVIDIA Intern**
+**Software Engineer · Delhi Technological University '26 · Ex-NVIDIA Intern**
 
 At NVIDIA, I worked in the GPU Compiler Verification Dev Tools team, building developer tooling for regression debugging and prioritization.
 
@@ -84,7 +84,7 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 # Amrit Singh Rawat
 
-**Software Engineer · DTU '26 · Ex-NVIDIA Intern**
+**Software Engineer · Delhi Technological University '26 · Ex-NVIDIA Intern**
 
 
 DTU B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
