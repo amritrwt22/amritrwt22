@@ -29,20 +29,19 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 ## Projects
 
-🔍 **[RepoLens](https://github.com/amritrwt22/RepoLens)** — Ask a codebase a question, get an answer cited to exact file paths and line numbers.
-Citations come from the database, never the model, and are pinned to the indexed commit SHA. Answer cache is keyed on that SHA, so re-indexing invalidates stale answers automatically. Recall@5 1.00 on the eval set.
+🔍 **[RepoLens](https://github.com/amritrwt22/RepoLens)** — Ask a codebase a question, get an answer cited to exact file paths and line numbers. Citations come from the database, never the model, pinned to the indexed commit SHA; answer cache keyed on that SHA, so re-indexing invalidates stale answers automatically. Refuses when retrieved code doesn't support an answer. Recall@5 1.00 on the eval set.
 `Python · FastAPI · pgvector · Gemini · RAG`
 
-🖥️ **[ThreadLine](https://github.com/amritrwt22/ThreadLine)** — Claude-style terminal chat app with persistent conversations in PostgreSQL and summarization for long chats.
+🖥️ **[ThreadLine](https://github.com/amritrwt22/ThreadLine)** — Claude-style terminal chat app: keyboard-first TUI, persistent conversations in PostgreSQL, summarization keeps long chats usable, slash commands and streaming replies.
 `Python · Textual · FastAPI · PostgreSQL · LangChain · Gemini`
 
-🧭 **[Issue Navigator](https://github.com/amritrwt22/Issue-Navigator)** — Paste a GitHub issue, get the files to change, cited to exact lines, and how similar bugs were fixed before. Scored by replaying solved issues with the fix hidden.
+🧭 **[Issue Navigator](https://github.com/amritrwt22/Issue-Navigator)** — Paste a GitHub issue, get the files to change cited to exact lines, plus how similar bugs were fixed before. Hybrid search: semantic + identifier + past-issue. Scored by replaying solved issues with the fix hidden.
 `Python · LangChain · pgvector · GitHub GraphQL · Gemini`
 
-🐝 **[nooa-swarm](https://github.com/amritrwt22/nooa-swarm)** — Multi-agent swarm on NVIDIA NOOA: orchestrator spawns Researcher, Writer and Critic specialists, returns a critic-checked report. Local-first, BYOK.
+🐝 **[nooa-swarm](https://github.com/amritrwt22/nooa-swarm)** — Multi-agent swarm on NVIDIA NOOA: orchestrator plans, then spawns Researcher, Writer and Critic specialists and returns a critic-checked report. Generic by design — swap tools/prompts for different tasks. Local-first, BYOK.
 `Python · NOOA · Gemini`
 
-💼 **[WorkWave](https://github.com/amritrwt22/WorkWave-main)** — MERN booking platform: dashboards, Razorpay payments, Socket.IO chat, JWT + OTP auth. [Live demo](https://work-wave-five.vercel.app/)
+💼 **[WorkWave](https://github.com/amritrwt22/WorkWave-main)** — MERN booking platform for local businesses: admin/user dashboards, Razorpay payments, Socket.IO live chat, JWT auth with OTP password reset. [Live demo](https://work-wave-five.vercel.app/)
 `React · Node.js · Express · MongoDB`
 
 ## Currently
