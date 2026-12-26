@@ -87,7 +87,7 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 **Software Engineer · Delhi Technological University '26 · Ex-NVIDIA Intern**
 
 
-DTU B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
+Delhi Technological University, B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:76b900,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
