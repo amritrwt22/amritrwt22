@@ -77,9 +77,13 @@ Citations come from the database, never the model, and are pinned to the indexed
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Languages:** Python · C++ · C · SQL · TypeScript · JavaScript
+
 **AI & retrieval:** LangChain · RAG · embeddings · vector search · pgvector · chunking · retrieval evaluation · structured output · LLM APIs (Gemini) · prompt engineering
+
 **Backend & web:** FastAPI · Flask · Celery · REST APIs · Node.js · Express · React · Next.js
+
 **Databases & tools:** PostgreSQL · Redis · MongoDB · Docker · Git · GitLab CI · Perforce · pytest · Linux · Postman
+
 **CS fundamentals:** Data Structures & Algorithms · Operating Systems · DBMS · OOP · LLD & design patterns
 
 ## 📊 GitHub stats
