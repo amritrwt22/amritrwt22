@@ -1,11 +1,6 @@
-<div align="center">
+# Amrit Singh Rawat
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:76b900&height=220&section=header&text=Amrit%20Singh%20Rawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20DTU%20%2726%20%C2%B7%20Ex-NVIDIA%20Intern&descAlignY=58&descSize=18" width="100%" alt="Amrit Singh Rawat"/>
-
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=76B900&center=true&vCenter=true&width=640&lines=Ex-NVIDIA+Intern+%C2%B7+2026;DTU+B.Tech+IT+%2726+%C2%B7+Minor+in+AI+%26+ML;GenAI+Developer+Tooling" alt="Typing SVG"/></a>
-
-</div>
+**Software Engineer · DTU '26 · Ex-NVIDIA Intern**
 
 At NVIDIA, I worked in the GPU Compiler Verification Dev Tools team, building developer tooling for regression debugging and prioritization.
 
@@ -87,20 +82,9 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 ## 📊 GitHub stats
 
-<div align="center">
+# Amrit Singh Rawat
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900&icon_color=76b900" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=76b900&fire=76b900&currStreakLabel=76b900" alt="Contribution streak"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/amritrwt22/amritrwt22/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
+**Software Engineer · DTU '26 · Ex-NVIDIA Intern**
 
 
 DTU B.Tech IT (AI/ML minor), CGPA 8.3 · LeetCode 1798, 1500+ problems
