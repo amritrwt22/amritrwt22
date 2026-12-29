@@ -90,8 +90,8 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900&icon_color=76b900" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=amritrwt22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900&icon_color=76b900" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=amritrwt22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=76b900" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=amritrwt22&theme=tokyonight&hide_border=true&background=0d1117&ring=76b900&fire=76b900&currStreakLabel=76b900" alt="Contribution streak"/>
 
