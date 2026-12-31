@@ -49,6 +49,7 @@ Next.js site hardening (Zod, reCAPTCHA v3) and Strapi v5 headless CMS; content u
 
 - Building the RepoLens frontend (React + TypeScript), then its API to demo-ready
 - Shipping ThreadLine Docker-first, BYOK
+- Building a remote MCP server for RepoLens so Claude, Cursor and ThreadLine can query indexed codebases as a tool
 
 ## Stack
 
