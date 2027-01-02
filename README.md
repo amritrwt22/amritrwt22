@@ -14,6 +14,7 @@ Now I build AI developer tools that help developers across the SDLC and make AI 
 
 Open to SDE roles in Bengaluru, Gurugram, Noida, Pune, Delhi, or remote.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amrit_Singh_Rawat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amrit-singh-rawat-59631826b/)
 [![Email](https://img.shields.io/badge/Email-amritrwt22%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amritrwt22@gmail.com)
 ![Open to SDE roles](https://img.shields.io/badge/Open_to-SDE_Roles-2ea44f?style=flat-square)
 ![LeetCode](https://img.shields.io/badge/LeetCode-1798_·_1500%2B-FFA116?style=flat-square&logo=leetcode&logoColor=white)
